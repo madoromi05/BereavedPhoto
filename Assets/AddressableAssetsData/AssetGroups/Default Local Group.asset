@@ -14,7 +14,12 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   m_GroupName: Default Local Group
   m_GUID: 6d47828ff5858fa4fbbc62e6dad67b5a
-  m_SerializeEntries: []
+  m_SerializeEntries:
+  - m_GUID: 5fae029abc4c64b438c7fb21d2578a20
+    m_Address: Assets/GameAssets/Test/AssetableTestObject.prefab
+    m_ReadOnly: 0
+    m_SerializedLabels: []
+    FlaggedDuringContentUpdateRestriction: 0
   m_ReadOnly: 0
   m_Settings: {fileID: 11400000, guid: 597cf9d93d7686c4f950de2f31a9f28d, type: 2}
   m_SchemaSet:

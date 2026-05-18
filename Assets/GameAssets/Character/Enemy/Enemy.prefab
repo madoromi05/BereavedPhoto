@@ -15,6 +15,7 @@ GameObject:
   - component: {fileID: 4617609571765535354}
   - component: {fileID: -4225457132487258664}
   - component: {fileID: -2300082283393957555}
+  - component: {fileID: -8907279812266083297}
   m_Layer: 0
   m_Name: Enemy
   m_TagString: Untagged
@@ -177,11 +178,22 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6dbc493d730113249855c2ae966b7fe3, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _player: {fileID: 1412428281932466107, guid: 88c91ff4e6bdeea4683d8a0ee7a75d48, type: 3}
   detectRange: 10
   chaseSpeed: 4
+  rotateSpeed: 10
+--- !u!114 &-8907279812266083297
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4642278563404172912}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9a2df105d2192384e8d898b43c5902be, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
   wanderSpeed: 2
   wanderInterval: 3
   rayDistance: 1.5
   avoidAngle: 45
-  rotateSpeed: 10

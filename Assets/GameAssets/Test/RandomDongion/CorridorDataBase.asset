@@ -14,7 +14,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   _entries:
   - CorridorType: 0
-    CorridorPrefab: {fileID: 6488183903742532064, guid: 21b6d2ebbd921b64c9950361508e676b, type: 3}
+    CorridorPrefab: {fileID: 6488183903742532064, guid: 05216f210e1479c44b646ce5709126b4, type: 3}
   - CorridorType: 1
     CorridorPrefab: {fileID: 6488183903742532064, guid: c430b8a1605020a43addee0434ea5167, type: 3}
   - CorridorType: 2

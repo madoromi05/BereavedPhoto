@@ -996,6 +996,7 @@ GameObject:
   m_Component:
   - component: {fileID: 1979387966}
   - component: {fileID: 1979387965}
+  - component: {fileID: 1979387967}
   m_Layer: 0
   m_Name: ScenarioManager
   m_TagString: Untagged
@@ -1015,13 +1016,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 6923e2b5c4f1ba0439fc20f4450062b6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  storyDatas:
-  - {fileID: 11400000, guid: c479fa94ed444064686bf5bcea06b6d9, type: 2}
-  background: {fileID: 2089420313}
-  characterImage: {fileID: 981272893}
-  storyText: {fileID: 494622971}
-  characterName: {fileID: 1593040986}
-  inputController: {fileID: 2094770417}
+  _storyDatas: []
+  _background: {fileID: 2089420313}
+  _characterImage: {fileID: 981272893}
+  _storyText: {fileID: 494622971}
+  _characterName: {fileID: 1593040986}
+  _inputController: {fileID: 2094770417}
 --- !u!4 &1979387966
 Transform:
   m_ObjectHideFlags: 0
@@ -1037,6 +1037,21 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1979387967
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1979387964}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 0dc3ab3c337b5ed47a4f144c8afc852a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  _prologueStories: []
+  _interludeStories: []
+  _epilogueStories: []
 --- !u!1 &2089420311
 GameObject:
   m_ObjectHideFlags: 0

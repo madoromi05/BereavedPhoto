@@ -1,5 +1,5 @@
 fileFormatVersion: 2
-guid: edf6d3b7f159e234e9d36c1aae1ae01f
+guid: d2b56c28e28ea97449ababafef56799c
 TrueTypeFontImporter:
   externalObjects: {}
   serializedVersion: 4
@@ -9,7 +9,7 @@ TrueTypeFontImporter:
   characterPadding: 1
   includeFontData: 1
   fontNames:
-  - Noto Sans JP
+  - Zen Old Mincho
   fallbackFontReferences: []
   customCharacters: 
   fontRenderingMode: 0

@@ -5,9 +5,14 @@
 
 ### ビルドと起動
 
-1. [Releases](https://github.com/madoromi05/2026_HorrorGame_BereavedPhoto/releases) から、 `BereavedPhoto.zip` をダウンロードします。
+1. [Releases](https://github.com/madoromi05/BereavedPhoto/releases) から、 `BereavedPhoto.zip` をダウンロードします。
 2. zip を展開します
 3. 展開した `BereavedPhoto` フォルダの `BereavedPhoto.exe` を起動します。
+
+### Unity で開く場合
+
+- Unity 6（6000.0.68f1）で開けます。
+- 下の「素材」にある Unity Asset Store の素材は、規約で再配布できないため、このリポジトリには入っていません。これらを使った部屋・家具・照明などは表示されません。遊ぶときは Releases の zip を使ってください。
 
 ## ゲーム概要
 

@@ -104,3 +104,17 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Unity Asset Store の素材は規約で再配布できないので、入れ直しても公開しない
+/Assets/Flashlight/
+/Assets/Flashlight.meta
+/Assets/Furniture/
+/Assets/Furniture.meta
+/Assets/GameInputControllerIconsFree/
+/Assets/GameInputControllerIconsFree.meta
+/Assets/Grimoire/
+/Assets/Grimoire.meta
+/Assets/New Solution Studio/
+/Assets/New Solution Studio.meta
+/Assets/Room/
+/Assets/Room.meta

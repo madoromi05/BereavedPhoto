@@ -3,7 +3,7 @@
 幽霊が歩き回る屋敷で、カメラを構えて 2 体の幽霊を解析する一人称のホラーゲームです。屋敷の間取りは、遊ぶたびに変わります。
 
 
-### ビルドと起動
+### 起動方法
 
 1. [Releases](https://github.com/madoromi05/BereavedPhoto/releases) から、 `BereavedPhoto.zip` をダウンロードします。
 2. zip を展開します
